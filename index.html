@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Glowties — Toko Gelang & Cincin Handmade</title>
+
+    <!-- Ganti / tambahkan foto Anda ke folder img/ sesuai nama di bawah -->
+    <!-- Contoh: img/gelang1.jpg, img/gelang2.jpg, img/cincin1.jpg, img/cincin2.jpg -->
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- dekorasi background bunga sederhana (CSS menangani tampilan) -->
+    <div class="bg-decor"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a class="brand" href="#home">Glowties</a>
+      </div>
+
+      <!-- user requested list section (preserve links) -->
+      <div class="nav-center">
+        <a href="#home">Home</a>
+        <a href="#jenis-produk">Jenis Produk</a>
+        <a href="#produk">Produk Video</a>
+      </div>
+
+      <div class="nav-right">
+        <button id="cartBtn" aria-label="Buka Keranjang">
+          🛍️ <span id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- ===== SECTION HOME ===== -->
+      <section id="home" class="content">
+        <h1 class="logo">Glowties</h1>
+        <div class="tagline-box">
+          <p class="tagline">
+            Tampil Unik & Stylish dengan Manik-Manik Handmade
+          </p>
+        </div>
+        <p class="desc">
+          GELANG & CINCIN HANDMADE — DIBUAT DENGAN KREATIVITAS UNTUK MELENGKAPI
+          GAYA KAMU. <br />
+          Produk cocok untuk hadiah, kado ulang tahun, atau menambah koleksi
+          aksesoris.
+        </p>
+        <div class="home-actions">
+          <a href="#jenis-produk" class="btn">Jenis Produk</a>
+          <a href="#produk" class="btn ghost">Lihat Produk</a>
+        </div>
+      </section>
+
+      <!-- ===== SECTION PROMO DISKON SPECIAL ===== -->
+      <section id="jenis-produk" class="jenis-produk">
+        <h1 style="color: orangered">Promo Diskon Special</h1>
+        <p style="text-align: center; font-weight: bold; color: #d9531e">
+          Beli Sekarang, Hemat hingga 20% untuk semua produk Glowties!
+        </p>
+
+        <div class="produk-container">
+          <!-- Produk 1: Gelang Manik-manik -->
+          <article
+            class="produk-item"
+            data-id="d1"
+            data-name="Gelang Manik-manik"
+            data-price="20000"
+            data-img="img/gelang-manik.jpg"
+          >
+            <div class="thumb">
+              <img src="img/gelang-manik.jpg" alt="Gelang Manik-manik" />
+            </div>
+            <h2>Gelang manik-manik</h2>
+            <div class="card-bottom">
+              <div class="price">
+                <del>Rp25.000</del> <span style="color: red">Rp20.000</span>
+              </div>
+              <button class="add-to-cart">Pesan Sekarang</button>
+            </div>
+          </article>
+
+          <!-- Produk 2: Strap Handphone -->
+          <article
+            class="produk-item"
+            data-id="d2"
+            data-name="Strap Handphone"
+            data-price="25000"
+            data-img="img/strap-hp.jpg"
+          >
+            <div class="thumb">
+              <img src="img/strap-hp.jpg" alt="Strap Handphone" />
+            </div>
+            <h2>Strap Handphone</h2>
+            <div class="card-bottom">
+              <div class="price">
+                <del>Rp30.000</del> <span style="color: red">Rp25.000</span>
+              </div>
+              <button class="add-to-cart">Pesan Sekarang</button>
+            </div>
+          </article>
+
+          <!-- Produk 3: Jam Tangan -->
+          <article
+            class="produk-item"
+            data-id="d3"
+            data-name="Jam Tangan"
+            data-price="40000"
+            data-img="img/jam-tangan.jpg"
+          >
+            <div class="thumb">
+              <img src="img/jam-tangan.jpg" alt="Jam Tangan" />
+            </div>
+            <h2>Jam Tangan</h2>
+            <div class="card-bottom">
+              <div class="price">
+                <del>Rp45.000</del> <span style="color: red">Rp40.000</span>
+              </div>
+              <button class="add-to-cart">Pesan Sekarang</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== SECTION PRODUK VIDEO ===== -->
+      <section id="produk" class="produk-body">
+        <h1 class="judul-produk">PRODUK GLOWTIES</h1>
+
+        <div class="video-container">
+          <div class="video-card">
+            <video controls>
+              <source src="video/dinda1.mp4" type="video/mp4" />
+              Browser Anda tidak mendukung video.
+            </video>
+          </div>
+
+          <div class="video-card">
+            <video controls>
+              <source src="video/dinda2.mp4" type="video/mp4" />
+              Browser Anda tidak mendukung video.
+            </video>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== SECTION TESTIMONI ===== -->
+    <section id="testimoni" class="testimoni">
+      <h1 class="judul-produk">TESTIMONI PELANGGAN</h1>
+      <div class="testi-container">
+        <div class="testi-item">
+          <img src="img/testi1.jpg" alt="Testimoni 1" />
+        </div>
+        <div class="testi-item">
+          <img src="img/testi2.jpg" alt="Testimoni 2" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION KELEBIHAN PRODUK ===== -->
+    <section id="kelebihan" class="kelebihan">
+      <h1 class="judul-produk">KELEBIHAN PRODUK GLOWTIES</h1>
+      <div class="kelebihan-container">
+        <div class="kelebihan-item">👏 Handmade dengan desain unik</div>
+        <div class="kelebihan-item">
+          📿 Bisa custom warna & model sesuai selera
+        </div>
+        <div class="kelebihan-item">⏱️ Tahan lama & tidak mudah rusak</div>
+        <div class="kelebihan-item">
+          🙂 Cocok untuk semua usia, dari remaja hingga dewasa
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION HUBUNGI KAMI ===== -->
+    <section id="kontak" class="kontak">
+      <h1 class="judul-produk">HUBUNGI GLOWTIES SEKARANG</h1>
+      <p>
+        Kami siap membantu kamu untuk order, custom, atau info lebih lanjut!
+      </p>
+
+      <div class="kontak-info">
+        <p>📱 0857-6138-5025</p>
+        <p>📸 @glowwties</p>
+        <p>📧 glowties.id@gmail.com</p>
+      </div>
+
+      <div class="kontak-buttons">
+        <a href="https://wa.me/6285761385025" class="btn">Pesan via WhatsApp</a>
+        <a href="https://www.instagram.com/glowwtiess_/" class="btn ghost"
+          >Cek Instagram</a
+        >
+      </div>
+    </section>
+
+    <!-- Keranjang (aside panel) -->
+    <aside id="cart" class="cart hidden" aria-hidden="true">
+      <div class="cart-head">
+        <h3>Keranjang Anda</h3>
+        <button id="closeCart" class="close">×</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <!-- item keranjang akan dirender di sini -->
+        <p class="empty">Keranjang kosong</p>
+      </div>
+      <div class="cart-foot">
+        <div class="total">Total: <strong id="cartTotal">Rp 0</strong></div>
+        <button id="checkoutBtn" class="btn checkout">Checkout</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
